@@ -1,0 +1,16 @@
+name = "voice-agent-dashboard"
+main = "worker/index.ts"
+compatibility_date = "2024-11-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+AWS_REGION = "eu-central-1"
+TABLE_NAME = "ACM_DEMO_DB"
+
+# Secrets (NICHT hier eintragen — via `wrangler secret put`):
+#   AWS_ACCESS_KEY_ID
+#   AWS_SECRET_ACCESS_KEY

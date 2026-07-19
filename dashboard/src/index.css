@@ -1,0 +1,63 @@
+:root {
+  /* Signal Console — Palette */
+  --paper: #f4f5f2;
+  --paper-raised: #fbfbf9;
+  --ink: #16191f;
+  --ink-soft: #3a3f48;
+  --muted: #717784;
+  --line: #e2e4de;
+  --line-strong: #d3d6cf;
+  --signal: #0fa47f;
+  --signal-soft: rgba(15, 164, 127, 0.1);
+  --coral: #e8623d;
+  --slate: #9aa1ac;
+
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Segoe UI Mono', Consolas, monospace;
+
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100svh;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(15, 164, 127, 0.06), transparent 60%),
+    var(--paper);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
